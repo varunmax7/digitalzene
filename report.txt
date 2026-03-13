@@ -1,0 +1,26 @@
+📄 DIGITALZEN WEEKLY REPORT
+========================================
+Date: 2025-05-25 18:53:05
+Digital Wellness Score: 87/100
+Risk Level: 🟢 Low Risk
+========================================
+
+SCORE BREAKDOWN:
++-------------------------+--------+
+| Category                | Value  |
++-------------------------+--------+
+| 🕐 Screen Time Impact     |     -0 |
+| 📱 Social Media Impact    |    -15 |
+| 😴 Sleep Bonus            |     +0 |
+| 😐 Mood Bonus             |     +2 |
+| 🧮 Final Score            |     87 |
++-------------------------+--------+
+
+DETOX TIPS:
++-----------------------------------------------+
+| Tip                                           |
++-----------------------------------------------+
+| Delete or hide one addictive app for 3 days.  |
++-----------------------------------------------+
+| Avoid screens 1 hour before sleep.            |
++-----------------------------------------------+
